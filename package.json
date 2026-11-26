@@ -1,0 +1,22 @@
+{
+  "name": "jobtrack",
+  "version": "1.0.0",
+  "description": "JobTrack: the TechyCamp DevOps Batch 05 course app. Track the DevOps jobs you apply to.",
+  "main": "src/server.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
