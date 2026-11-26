@@ -1,4 +1,4 @@
-# JobTrack TechyCamp Batch05
+# JobTrack
 
 The course app for **TechyCamp DevOps for Beginners, Batch 05**: a small web app to track the DevOps jobs you apply to.
 
