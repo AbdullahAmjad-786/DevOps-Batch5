@@ -2,7 +2,7 @@
 
 The course app for **TechyCamp DevOps for Beginners, Batch 05**: a small web app to track the DevOps jobs you apply to.
 
-You'll use this same app for all 8 weeks. Every week it moves one step closer to running like a real production app for Azure.
+You'll use this same app for all 8 weeks. Every week it moves one step closer to running like a real production app.
 
 | Week | Topic | What happens to JobTrack |
 |---|---|---|
