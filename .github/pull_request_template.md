@@ -8,6 +8,6 @@
 
 ## Checklist
 
-- [ ] My branch name says what it does (for example `add-alikhan` or `fix-footer-typo`)
+- [ ] My branch name says what it does (for example `update-readme` or `fix-footer-typo`)
 - [ ] This pull request changes one thing only
 - [ ] No passwords, keys or tokens in my changes
