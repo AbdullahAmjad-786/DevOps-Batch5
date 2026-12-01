@@ -1,0 +1,13 @@
+name: Hello TechyCamp Batch05
+
+on: 
+  push
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say hello
+        run: echo "Hello from a Github robot!"
+      - name: Get my Code
+        uses: actions/checkout@v7
