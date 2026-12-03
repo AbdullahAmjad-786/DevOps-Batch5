@@ -35,3 +35,11 @@ jobs:
            echo "The key has ${#API_KEY} characters"
            echo "The key is $API_KEY"
            echo "Website Name is $Website"
+
+      - name: Save the coverage report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: coverage-report
+          path: coverage/
+          retention-days: 7
