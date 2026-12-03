@@ -37,7 +37,7 @@ jobs:
       - name: Run the tests
         run: |
            npm test
-           ls -las
+           ls -las tests
 
       - name: Save the coverage report
         if: ${{ !cancelled() }}
