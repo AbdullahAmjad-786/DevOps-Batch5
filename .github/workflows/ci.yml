@@ -35,6 +35,7 @@ jobs:
            echo "The key has ${#API_KEY} characters"
            echo "The key is $API_KEY"
            echo "Website Name is $Website"
+           ls -las
 
       - name: Save the coverage report
         if: ${{ !cancelled() }}
