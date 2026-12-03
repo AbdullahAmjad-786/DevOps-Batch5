@@ -10,6 +10,9 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    env:
+      API_KEY: ${{ secrets.DEMO_API_KEY }}
+      Website: ${{ vars.APP_NAME }}
     steps:
       - name: Get the code
         uses: actions/checkout@v7
@@ -25,3 +28,10 @@ jobs:
 
       - name: Run the tests
         run: npm test
+
+      - name: Use the secret
+        run: |
+           if [ -z "$API_KEY" ]; then echo "No secret!"; exit 1; fi
+           echo "The key has ${#API_KEY} characters"
+           echo "The key is $API_KEY"
+           echo "Website Name is $Website"
