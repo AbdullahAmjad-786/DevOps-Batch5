@@ -43,6 +43,6 @@ jobs:
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v7
         with:
-          name: coverage-report
-          path: console.log
+          name: packages
+          path: package.json
           retention-days: 7
