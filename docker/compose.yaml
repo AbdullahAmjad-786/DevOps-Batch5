@@ -1,0 +1,39 @@
+services:
+  app:
+    build: 
+      dockerfile: dev.Dockerfile
+      context: .
+    environment:
+      APP_ENV: compose
+    volumes: 
+      - jobtrack-data:/app/data
+    networks:
+      - jt_net
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3000/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      restart: 
+        unless-stopped
+
+  web:
+    image: nginx:1.29-alpine
+    ports: 
+      - "8080:80"
+    volumes: 
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    networks:
+      - jt_net
+    depends_on:
+      app:
+        condition: 
+          service_healthy
+    restart: 
+      unless-stopped
+
+volumes:
+  jobtrack-data:
+
+networks:
+  jt_net:
